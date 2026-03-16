@@ -24,24 +24,7 @@ Each sphere is documented with rich theoretical content and accompanied by **run
 
 ## 🗺️ Map of Intelligence Spheres
 
-```
-                        ╔══════════════════════╗
-                        ║     NooSphere        ║
-                        ║  Intelligence Map    ║
-                        ╚══════════╦═══════════╝
-               ┌───────────────────┼───────────────────┐
-               │                   │                   │
-    ┌──────────▼──────────┐ ┌─────▼──────┐ ┌─────────▼──────────┐
-    │  🎭 Gardner's 8     │ │ 💧 Fluid   │ │ ❤️ Emotional       │
-    │  Multiple           │ │    vs      │ │    Intelligence    │
-    │  Intelligences      │ │ 💎 Crystal │ │    (Goleman)       │
-    └──────────┬──────────┘ └─────┬──────┘ └─────────┬──────────┘
-               │                   │                   │
-    ┌──────────▼──────────┐ ┌─────▼──────┐ ┌─────────▼──────────┐
-    │  🎓 Academic /      │ │ 🤖 AI vs  │ │ 🤝 AI Agents       │
-    │  Social / Practical │ │ 🧠 Human  │ │    & Experiments    │
-    └─────────────────────┘ └────────────┘ └────────────────────┘
-```
+![NooSphere Intelligence Map](https://github.com/DJOMATIN-AHO-Christian/Noosphere-ai/blob/main/Image/intelligence-map.png.png) 
 
 ---
 
